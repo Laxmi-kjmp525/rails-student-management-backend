@@ -1,0 +1,28 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+development:
+  <<: *default
+  database: weblog_development
+  username: postgres
+  password: Laxmi@270899
+  host: 127.0.0.1
+  port: 5432
+
+test:
+  <<: *default
+  database: weblog_test
+  username: postgres
+  password: Laxmi@270899
+  host: 127.0.0.1
+  port: 5432
+
+production:
+  <<: *default
+  database: weblog_production
+  username: postgres
+  password: Laxmi@270899
+  host: 127.0.0.1
+  port: 5432
