@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gem "whenever", require: false
 
 # Rails
-gem "rails", "~> 8.1.2"
+gem "rails", "~> 8.1.3"
 
 # Asset pipeline
 gem "propshaft"
